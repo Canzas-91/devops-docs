@@ -26,7 +26,3 @@ Publish documentation → Run workflow.
 ## Восстановление
 
 Перед восстановлением изучите [журнал типовых инцидентов](incidents.md).
-
-## Проверка CI
-
-[Несуществующая страница](missing-page.md)
